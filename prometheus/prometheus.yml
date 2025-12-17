@@ -1,0 +1,25 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'apigateway'
+    static_configs:
+      - targets: ['apigateway:80']
+    metrics_path: '/metrics'
+
+  - job_name: 'userservice'
+    static_configs:
+      - targets: ['userservice:80']
+    metrics_path: '/metrics'
+
+  - job_name: 'orderservice'
+    static_configs:
+      - targets: ['orderservice:80']
+    metrics_path: '/metrics'
+
+  - job_name: 'productservice'
+    static_configs:
+      - targets: ['productservice:80']
+    metrics_path: '/metrics'
+
