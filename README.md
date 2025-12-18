@@ -52,7 +52,7 @@
 
 ```bash
 # Клонирование репозитория
-git clone <repository-url>
+git clone https://github.com/1vanRybin/store_microservice_api
 cd store_microservice_api
 
 # Запуск всех сервисов
